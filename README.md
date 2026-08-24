@@ -1,10 +1,10 @@
 ## Hola , que tal? 🙂
 
-Soy Jorge, desarrollador backend centrado en sistemas backend y APIs, trabajando desde España.
+Soy Jorge, analista programador centrado en sistemas backend y APIs, trabajando desde España.
 
-Mayoritariamente con Java y Spring Framework, desarrollando servicios backend y APIs REST apoyadas en bases de datos relacionales como Oracle.
+Mayoritariamente con Java y Spring Framework, desarrollando servicios backend y APIs REST apoyadas en bases de datos relacionales como Oracle, MySQL, PostgreSQL, MariaDB.
 
-También suelo utilizar herramientas como Docker para la contenerización de aplicaciones, Git para el control de versiones y Maven para la gestión de dependencias y construcción de proyectos junto con Ant.
+Tengo manejo con Docker y la contenerización de aplicaciones, Git para el control de versiones y control de flujos multi-rama. Llevo 4 años entendiendo y mejorando proyectos legacy en el entorno empresarial.
 
 En este perfil estaré subiendo mis proyectos personales, tanto pruebas como pequeños proyectos en los que esté trabajando tanto para practicar y estudiar, como para atender alguna necesidad que pueda poner solución mediante software.
 
